@@ -1,0 +1,1 @@
+Notifier plugins are functions used to create some form of user-visible notification when a channel changes its status. basin::notify() calls a notifier plugin with a channel JSON object as the only argument. A notifier can parse that JSON object to retrieve the information it wants. Notifier plugins should follow [[formatting guidelines|Notification-Formatting-Guidelines]].
