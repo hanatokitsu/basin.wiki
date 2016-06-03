@@ -1,5 +1,3 @@
-# Notification Formatting Guidelines
-
 Notifications consist of three main parts: title, subtitle, body.
 
 ```
